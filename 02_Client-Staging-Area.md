@@ -1,1 +1,1 @@
-02_Client Staging Area
+[02_Client Staging Area](https://docs.google.com/document/d/1cGKaDSMVeMXWkmPg6l0_PxNPB5F3JJrsxaTqTRiKuvc/edit?usp=sharing)
