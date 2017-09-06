@@ -1,9 +1,10 @@
 # Good News Technologies LLC 
-Gloria  
-gloria@goodnewstechies.com
-206.683.1507 
+Client: Gloria  
+Email: gloria@goodnewstechies.com
+Phone: 206.683.1507 
 
-Design : [Piano Hagens] 
+Designer : [Piano Hagens](pianohagens@gmail.com)
+
 Development : [Piano Hagens](pianohagens@gmail.com)
 
 ## Assignments
