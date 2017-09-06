@@ -7,28 +7,27 @@ Designer : [Piano Hagens](pianohagens@gmail.com)
 Development : [Piano Hagens](pianohagens@gmail.com)   
 
 ## Assignments 
-[01_Client Interview](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
-[02_Client Staging Area](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
+[01_Client Interview](https://github.com/pianohagens/GoodNewsTechnologies/wiki/01_Client-Interview)  
+[02_Client Staging Area](https://github.com/pianohagens/GoodNewsTechnologies/wiki)  
 [03_Development Staging Server](https://www.phagens.com/goodnewstech/)  
  	
-[04_Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/)  
-[05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/)  
+[04_Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/wiki/04_Project-Proposal)  
+[05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/wiki/05_Project-Schedule)  
 	
- [06_Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Information-Architecture) 
+ [06_Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/06_Information-Architecture) 
 
-[07_Set Up Wordpress and Github](https://github.com/pianohagens/GoodNewsTechnologies/Set-Up-WordPress-&-GitHub)  
+[07_Set Up Wordpress and Github](https://github.com/pianohagens/GoodNewsTechnologies/wiki/07_Set-Up-Wordpress-and-Github)  
 
-[08_Content Layout (Wireframes)](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Wireframes)  
+[08_Content Layout (Wireframes)](https://github.com/pianohagens/GoodNewsTechnologies/wiki/08_Content-Layout-(Wireframes))  
 
-[09_Create WordPress Content & Menu System](https://www.phagens.com/goodnewstech/)  
+[09_Create WordPress Content & Menu System](https://github.com/pianohagens/GoodNewsTechnologies/wiki/09_Create-WordPress-Content-&-Menu-System)  
 
-[10_Visual Design Studies](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Visual-Design-Studies)  
+[10_Visual Design Studies](https://github.com/pianohagens/GoodNewsTechnologies/wiki/10_Visual-Design-Studies)  
 
-[11_Wordpress Theme Creation](https://www.phagens.com/goodnewstech/)
+[11_Wordpress Theme Creation](https://github.com/pianohagens/GoodNewsTechnologies/wiki/11_Wordpress-Theme-Creation)  
+
+[12_Design Specifications](https://github.com/pianohagens/GoodNewsTechnologies/wiki/11_Wordpress-Theme-Creation)  
   
-
-[12_Design Specifications](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Design-Specifications)  
-  
-[13_Visual Design Implementation & Development](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications) 
+[13_Visual Design Implementation & Development](https://github.com/pianohagens/GoodNewsTechnologies/wiki/13_Visual-Design-Implementation-&-Development) 
 	
-[14_Final Protosite](https://github.com/pianohagens/GoodNewsTechnologies/)  
+[14_Final Protosite](https://github.com/pianohagens/GoodNewsTechnologies/wiki/14_Final-Protosite)  
