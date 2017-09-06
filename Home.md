@@ -7,30 +7,28 @@ Design : [Piano Hagens]
 Development : [Piano Hagens](pianohagens@gmail.com)
 
 ## Assignments
-[Client Interview](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
-[Client Staging Area](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
-[Development Staging Server](https://www.phagens.com/goodnewstech/)  
+[01_Client Interview](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
+[02_Client Staging Area](https://https://github.com/pianohagens/GoodNewsTechnologies/)  
+[03_Development Staging Server](https://www.phagens.com/goodnewstech/)  
  	
-[Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/)  
-[Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/)  
+[04_Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/)  
+[05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/)  
 	
- [Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Information-Architecture) 
+ [06_Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Information-Architecture) 
 
-[Set Up Wordpress and Github](https://github.com/pianohagens/GoodNewsTechnologies/Set-Up-WordPress-&-GitHub)  
+[07_Set Up Wordpress and Github](https://github.com/pianohagens/GoodNewsTechnologies/Set-Up-WordPress-&-GitHub)  
 
-[Wireframes](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Wireframes)  
+[08_Content Layout (Wireframes)](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Wireframes)  
 
-[Create WordPress Content & Menu System](https://www.phagens.com/goodnewstech/)  
+[09_Create WordPress Content & Menu System](https://www.phagens.com/goodnewstech/)  
 
-[Visual Design Studies](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Visual-Design-Studies)  
-[Wordpress Theme Creation](https://www.phagens.com/goodnewstech/)
+[10_Visual Design Studies](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Visual-Design-Studies)  
+
+[11_Wordpress Theme Creation](https://www.phagens.com/goodnewstech/)
   
 
-[Design Specifications](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Design-Specifications)  
+[12_Design Specifications](https://github.com/pianohagens/GoodNewsTechnologies/wiki/Design-Specifications)  
   
-[Visual Design Implementation & Development](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications) 
- 
-
-[Continue working on final site](https://www.phagens.com/goodnewstech/)  
+[13_Visual Design Implementation & Development](https://github.com/stoneliz/TheWindingPath/wiki/Design-Specifications) 
 	
-[Final Protosite](https://github.com/pianohagens/GoodNewsTechnologies/)  
+[14_Final Protosite](https://github.com/pianohagens/GoodNewsTechnologies/)  
