@@ -37,7 +37,7 @@ How can I donate?
 
  ## Client Survey Structure 
 
-	## Or
+![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav01.png)
 
 
 ## Here some studies of the navigation bar:
@@ -63,9 +63,9 @@ Give which is “Donation” will be placing the end and hav different color of 
 ### Sorry, I have lacked the information of what should be contain in “Product” of church tech website. Yes, you can have “Product” tag on the navigation, but let me know where and I’ll reserve some space for your product information.
  
 ## Results & Conclusion:
-
+![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav02.png)
 ### Here is the Result that I have came up how it look of the navigation
-
+![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav03.png)
 
 
 
