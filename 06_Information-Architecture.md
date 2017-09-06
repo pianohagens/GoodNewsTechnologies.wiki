@@ -54,33 +54,25 @@ Do I understand it?
 ### The “About” in this manner users are immediately welcomed by the purpose of the mission and those involved. This clarifies the mission purpose for anyone not familiar with the organization and thus can get an understanding of the sites content. 
 ### Ministries are people whoever newcomer or church member to join as soon as possible. Therefore “Ministries  ” should after to “About”. Ministries can have drop down menu to divide by Church Groups of “All Ministries”, “Chinese Group”, “Spanish Group”, “Children”, “Youth”, “Women”, “Men”, and etc. So, users can join whatever group they want to.
 ### Locations, Churches might have many different branch service in different location, and it is pretty important for people to lookup the location before they sign in anything. Location tag does not have to have drop down menu, but a svg locator map will be really helpful.
-### Media is the tag should contain Sermons and Videos to provide backup information that member absent, missed, or review the word of God.
-### Resources tag should be the place to lookup “Online bulletin, Pray Request Forms, Newsletters, Volunteers, some friendly links, and etc.
-Events is closely tied with the user it would be useful to appropriately link to the church calendar of events if needed or have a banner in the “About” page highlighting any upcoming events. Success stories, Images, and other useful information can be highlighted using social media outlets if or when you may decide to start a blog. 
+#### Media is the tag should contain Sermons and Videos to provide backup information that member absent, missed, or review the word of God.
+#### Resources tag should be the place to lookup “Online bulletin, Pray Request Forms, Newsletters, Volunteers, some friendly links, and etc.
+#### Events is closely tied with the user it would be useful to appropriately link to the church calendar of events if needed or have a banner in the “About” page highlighting any upcoming events. Success stories, Images, and other useful information can be highlighted using social media outlets if or when you may decide to start a blog. 
 Contact, the consideration was appropriate for the context of the “Search Map”.  By placing the content in “Search Map” under the “Contact” below the general contact information. Users can further explore which church or member location near by, then send a contact form to where the user found on the Search Map.
 Give which is “Donation” will be placing the end and hav different color of the other tag of the navigation, it shows important, highlight, and easy to find.
 
-### Sorry, I have lacked the information of what should be contain in “Product” of church tech website. Yes, you can have “Product” tag on the navigation, but let me know where and I’ll reserve some space for your product information.
+#### Sorry, I have lacked the information of what should be contain in “Product” of church tech website. Yes, you can have “Product” tag on the navigation, but let me know where and I’ll reserve some space for your product information.
  
 ## Results & Conclusion:
-![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav02.png)
+
 ### Here is the Result that I have came up how it look of the navigation
-![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav03.png)
-
-
-
-
-
-
-
-
+![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav02.PNG)
 
 Here is the SiteMap:
 
+![From Client Survey](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/inforNav03.png)
 
 
-
-You are welcome to have more ideas or any change you want for the navigation bar here.
+#### You are welcome to have more ideas or any change you want for the navigation bar here.
  
 
 
