@@ -1,4 +1,4 @@
-### Project: Good News Technologies LLC  
+### Project: Good News Technologies LLC 
 #### Web Designer : Piano Hagens
 #### Web Developer : Piano Hagens
 #### Sep 2017
