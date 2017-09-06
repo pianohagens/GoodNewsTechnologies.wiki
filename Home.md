@@ -9,7 +9,7 @@ Development : [Piano Hagens](pianohagens@gmail.com)
 ## Assignments 
 [01_Client Interview](https://github.com/pianohagens/GoodNewsTechnologies/wiki/01_Client-Interview)  
 [02_Client Staging Area](https://github.com/pianohagens/GoodNewsTechnologies/wiki)  
-[03_Development Staging Server](https://www.phagns.com/goodNewsTech/)   	
+[03_Development Staging Server](https://www.phagns.com/goodNewsTech/)        	
 [04_Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/wiki/04_Project-Proposal)  
 [05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/wiki/05_Project-Schedule)  	
 [06_Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/06_Information-Architecture) 
