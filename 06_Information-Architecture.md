@@ -1,6 +1,6 @@
 ### Project: Good News Technologies LLC 
 #### Web Designer : Piano Hagens   
-#### Web Developer : Piano Hagens   
+#### Web Developer : Piano Hagens  
 #### Sep 2017   
 #### Brand new Website, no Current Sitemap analyzes needed.
 
