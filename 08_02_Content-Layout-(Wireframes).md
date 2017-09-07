@@ -1,15 +1,15 @@
 [WordPress Prototype Theme Creation _ Wireframe Theme](https://www.phagens.com/web210/wireframe/)
 ## HOMEPAGE
 ### Desktop
-![homepage-desktop]()
+![homepage-desktop](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/deskteopHome.png)
 ### Mobile
-![homepage-mobile]()
+![homepage-mobile](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/mobileHomepage.png)
 
-## MAIN PAGE
+## EACH PAGE
 ### Desktop
-![mainpage-desktop]()
+![mainpage-desktop](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/deskteopEach.png)
 ### Mobile
-![mainpage-mobile]()
+![mainpage-mobile](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/mobileEachpage.png)
 
 ## SUB PAGE
 ### Desktop
