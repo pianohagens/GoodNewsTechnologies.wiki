@@ -13,6 +13,6 @@
 
 ## SUB PAGE
 ### Desktop
-![subpage-desktop]()
+![subpage-desktop](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/deskteopSub.png)
 ### Mobile
-![subpage-mobile]()
+![subpage-mobile](https://github.com/pianohagens/GoodNewsTechnologies/blob/master/mobileSubpage.png)
