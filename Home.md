@@ -12,7 +12,7 @@ Development : [Piano Hagens](pianohagens@gmail.com)
 [03_Development Staging Server](https://www.phagens.com/goodNewsTech/)        	
 
 [04_Project Proposal](https://github.com/pianohagens/GoodNewsTechnologies/wiki/04_Project-Proposal)  
-[05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/wiki/05_Project-Schedule)  	
+[05_Project Schedule](https://github.com/pianohagens/GoodNewsTechnologies/wiki/05_Project-Schedule) 
 [06_Information Architecture](https://github.com/pianohagens/GoodNewsTechnologies/wiki/06_Information-Architecture)
  
 [07_Set Up Wordpress and Github](https://github.com/pianohagens/GoodNewsTechnologies/wiki/07_Set-Up-Wordpress-and-Github)   
